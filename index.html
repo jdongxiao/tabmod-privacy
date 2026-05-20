@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — TabMod</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    color: #1a1d23;
+    background: #f7f8fa;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+    padding: 0;
+  }
+
+  .header {
+    background: linear-gradient(135deg, #1a73e8, #0d47a1);
+    color: white;
+    padding: 48px 24px;
+    text-align: center;
+  }
+
+  .header h1 {
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 8px;
+    letter-spacing: -0.5px;
+  }
+
+  .header p {
+    font-size: 15px;
+    opacity: 0.9;
+  }
+
+  .header .badge {
+    display: inline-block;
+    background: rgba(255,255,255,0.15);
+    padding: 4px 16px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 16px;
+    letter-spacing: 0.3px;
+  }
+
+  .container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 40px 24px 60px;
+  }
+
+  .last-updated {
+    font-size: 14px;
+    color: #5f6368;
+    margin-bottom: 32px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #dadce0;
+  }
+
+  h2 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #1a1d23;
+    margin: 32px 0 12px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid #e8eaed;
+  }
+
+  h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1a1d23;
+    margin: 20px 0 8px;
+  }
+
+  p, li {
+    font-size: 15px;
+    color: #3c4043;
+    margin-bottom: 12px;
+  }
+
+  ul, ol {
+    padding-left: 24px;
+    margin-bottom: 16px;
+  }
+
+  li { margin-bottom: 6px; }
+
+  .highlight-box {
+    background: #e8f5e9;
+    border-left: 4px solid #34a853;
+    padding: 16px 20px;
+    border-radius: 0 8px 8px 0;
+    margin: 20px 0;
+  }
+
+  .highlight-box.info {
+    background: #e3f2fd;
+    border-left-color: #1a73e8;
+  }
+
+  .highlight-box.warn {
+    background: #fef3e0;
+    border-left-color: #f9ab00;
+  }
+
+  .table-wrap {
+    overflow-x: auto;
+    margin: 16px 0;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+  }
+
+  th, td {
+    padding: 10px 14px;
+    border: 1px solid #dadce0;
+    text-align: left;
+  }
+
+  th {
+    background: #f1f3f4;
+    font-weight: 600;
+  }
+
+  strong { color: #1a1d23; }
+
+  a { color: #1a73e8; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  .footer {
+    text-align: center;
+    padding: 32px 24px;
+    border-top: 1px solid #dadce0;
+    font-size: 13px;
+    color: #5f6368;
+  }
+
+  @media (max-width: 600px) {
+    .header { padding: 32px 16px; }
+    .header h1 { font-size: 24px; }
+    .container { padding: 24px 16px 40px; }
+    h2 { font-size: 18px; }
+    p, li { font-size: 14px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="badge">🔒 Privacy First</div>
+  <h1>TabMod Privacy Policy</h1>
+  <p>Your data stays yours. We design for privacy by default.</p>
+</div>
+
+<div class="container">
+  <p class="last-updated"><strong>Last updated:</strong> May 19, 2026</p>
+
+  <!-- ============================================================ -->
+  <h2>Introduction</h2>
+  <p>
+    TabMod ("we", "our", or "us") is a Chrome extension that helps you manage,
+    organize, and sync your browser tabs. We are committed to protecting your
+    privacy. This policy explains what data we handle, how we handle it, and
+    your rights over that data.
+  </p>
+  <p>
+    <strong>Our core principle: All data stays on your device by default.</strong>
+    TabMod is designed to work fully offline without any data leaving your
+    computer. Cloud sync is an optional, Pro-only feature that you must
+    explicitly enable.
+  </p>
+
+  <div class="highlight-box">
+    <strong>✅ Privacy by Design:</strong> We collect the absolute minimum data
+    needed for the extension to function. No tracking scripts, no analytics
+    cookies, no third-party data sharing.
+  </div>
+
+  <!-- ============================================================ -->
+  <h2>1. Data We Collect</h2>
+
+  <h3>1.1 Local Data (always collected, never transmitted)</h3>
+  <p>When you use TabMod, the following data is stored exclusively on your
+  local device using Chrome's built-in <code>chrome.storage.local</code> API:</p>
+
+  <div class="table-wrap">
+  <table>
+    <tr><th>Data</th><th>Purpose</th><th>Storage</th></tr>
+    <tr>
+      <td>Tab URLs and page titles</td>
+      <td>To display your saved tabs in organized lists</td>
+      <td>Local only</td>
+    </tr>
+    <tr>
+      <td>Workspace and folder names</td>
+      <td>To organize tabs into named groups</td>
+      <td>Local only</td>
+    </tr>
+    <tr>
+      <td>Extension settings (theme, language, etc.)</td>
+      <td>To remember your preferences</td>
+      <td>Local only</td>
+    </tr>
+    <tr>
+      <td>Anonymous usage counters</td>
+      <td>To show you stats (tabs saved, memory saved)</td>
+      <td>Local only</td>
+    </tr>
+  </table>
+  </div>
+
+  <p><strong>We never have access to this data.</strong> It never leaves your
+  computer unless you explicitly enable cloud sync.</p>
+
+  <h3>1.2 Cloud Sync Data (optional, Pro feature)</h3>
+  <p>If you choose to enable cloud sync, the following data is transmitted to
+  our cloud provider (Supabase, hosted in the United States) and stored
+  encrypted:</p>
+
+  <div class="table-wrap">
+  <table>
+    <tr><th>Data</th><th>Purpose</th></tr>
+    <tr><td>Tab URLs and page titles</td><td>Synced across your devices</td></tr>
+    <tr><td>Workspace/folder names and structure</td><td>Synced across your devices</td></tr>
+    <tr><td>Account email address</td><td>To identify your account</td></tr>
+    <tr><td>Sync metadata (timestamps, device IDs)</td><td>To resolve conflicts between devices</td></tr>
+  </table>
+  </div>
+
+  <h3>1.3 Payment Data</h3>
+  <p>Pro subscriptions are processed by <strong>Lemon Squeezy</strong>
+  (Paddle). We do not see, store, or process your payment details. Credit card
+  numbers, PayPal addresses, and billing information are handled entirely by
+  Lemon Squeezy under their privacy policy.</p>
+
+  <!-- ============================================================ -->
+  <h2>2. Data We NEVER Collect</h2>
+
+  <div class="highlight-box warn">
+    <strong>🚫 Never collected under any circumstances:</strong>
+  </div>
+
+  <ul>
+    <li>Your browsing history</li>
+    <li>Cookies, session tokens, or authentication credentials</li>
+    <li>Passwords or form data</li>
+    <li>Content of web pages you visit (beyond title and URL)</li>
+    <li>Personal identity information (name, address, phone number)</li>
+    <li>Location data</li>
+    <li>Health, financial, or sensitive category data</li>
+  </ul>
+
+  <!-- ============================================================ -->
+  <h2>3. How We Handle Your Data</h2>
+
+  <h3>3.1 Encryption</h3>
+  <ul>
+    <li><strong>In transit:</strong> All communications with our servers use
+    HTTPS/TLS 1.3 encryption.</li>
+    <li><strong>At rest:</strong> Cloud-synced data is stored in encrypted
+    databases (AES-256).</li>
+    <li><strong>Local:</strong> Data stored locally uses Chrome's built-in
+    sandboxed storage, which is encrypted at the OS level.</li>
+  </ul>
+
+  <h3>3.2 Data Retention</h3>
+  <ul>
+    <li><strong>Local data:</strong> Retained until you uninstall the extension
+    or click "Clear All Data" in settings. Uninstalling TabMod will remove all
+    locally stored data.</li>
+    <li><strong>Cloud data:</strong> Retained while your account is active. You
+    can delete all cloud data at any time from within the extension settings.
+    Deleted data is purged from our servers within 30 days.</li>
+  </ul>
+
+  <h3>3.3 Third-Party Services</h3>
+
+  <div class="table-wrap">
+  <table>
+    <tr><th>Service</th><th>Purpose</th><th>Data Shared</th></tr>
+    <tr>
+      <td><a href="https://supabase.com/privacy" target="_blank">Supabase</a></td>
+      <td>Cloud database for optional sync</td>
+      <td>Tab URLs, titles, account email</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.lemonsqueezy.com/privacy" target="_blank">Lemon Squeezy</a></td>
+      <td>Payment processing for Pro subscriptions</td>
+      <td>Payment details (handled by Lemon Squeezy, not us)</td>
+    </tr>
+  </table>
+  </div>
+
+  <p>We do not use Google Analytics, Facebook Pixel, or any advertising or
+  tracking SDKs.</p>
+
+  <!-- ============================================================ -->
+  <h2>4. Your Rights (GDPR &amp; CCPA)</h2>
+
+  <p>If you are located in the European Economic Area (EEA), United Kingdom,
+  or California, you have the following rights under GDPR and CCPA:</p>
+
+  <div class="table-wrap">
+  <table>
+    <tr><th>Right</th><th>How to Exercise</th></tr>
+    <tr>
+      <td><strong>Right to Access</strong></td>
+      <td>Export your data from extension settings (JSON format)</td>
+    </tr>
+    <tr>
+      <td><strong>Right to Deletion</strong></td>
+      <td>Click "Delete All Cloud Data" in extension settings, or
+      email <a href="mailto:privacy@tabmod.app">privacy@tabmod.app</a></td>
+    </tr>
+    <tr>
+      <td><strong>Right to Data Portability</strong></td>
+      <td>Use the export function in settings to download your data</td>
+    </tr>
+    <tr>
+      <td><strong>Right to Object</strong></td>
+      <td>Do not enable cloud sync — all data stays local by default</td>
+    </tr>
+    <tr>
+      <td><strong>Right to Rectification</strong></td>
+      <td>Edit workspace/folder names directly in the extension</td>
+    </tr>
+  </table>
+  </div>
+
+  <p>To exercise any of these rights, contact us at
+  <a href="mailto:privacy@tabmod.app">privacy@tabmod.app</a>. We will respond
+  within 30 days.</p>
+
+  <!-- ============================================================ -->
+  <h2>5. Data Security</h2>
+
+  <p>We implement appropriate technical and organizational measures to protect
+  your data:</p>
+  <ul>
+    <li>All cloud data encrypted in transit (TLS 1.3) and at rest (AES-256)</li>
+    <li>Supabase Row-Level Security ensures you can only access your own data</li>
+    <li>No tracking scripts, analytics cookies, or third-party embeds</li>
+    <li>Regular security reviews of our codebase</li>
+    <li>Minimal permission model — the extension only requests permissions
+    essential for its function</li>
+  </ul>
+
+  <!-- ============================================================ -->
+  <h2>6. Children's Privacy</h2>
+  <p>TabMod is not directed at children under 13 (or under 16 in the EEA).
+  We do not knowingly collect data from children. If you believe a child has
+  provided us with data, contact us at
+  <a href="mailto:privacy@tabmod.app">privacy@tabmod.app</a> and we will
+  delete it.</p>
+
+  <!-- ============================================================ -->
+  <h2>7. Changes to This Policy</h2>
+  <p>We will notify users of material changes via:</p>
+  <ul>
+    <li>An in-extension notification on the next launch after the policy update</li>
+    <li>Updating the "Last updated" date at the top of this page</li>
+    <li>A notice on our Chrome Web Store listing</li>
+  </ul>
+  <p>We encourage you to review this policy periodically.</p>
+
+  <!-- ============================================================ -->
+  <h2>8. Contact</h2>
+
+  <p>If you have questions, concerns, or data requests:</p>
+
+  <ul>
+    <li><strong>Email:</strong> <a href="mailto:privacy@tabmod.app">privacy@tabmod.app</a></li>
+    <li><strong>Developer:</strong> TabMod Team</li>
+    <li><strong>Physical address:</strong> Available upon request for legal purposes</li>
+  </ul>
+
+  <div class="highlight-box info">
+    <strong>🔍 Data Protection Officer:</strong> We are a small independent
+    development team. For GDPR Article 27 representation in the EU, please
+    contact us at <a href="mailto:privacy@tabmod.app">privacy@tabmod.app</a>
+    and we will coordinate a representative.
+  </div>
+
+</div>
+
+<div class="footer">
+  TabMod &mdash; Smart Tab Manager for Chrome<br>
+  <a href="https://chromewebstore.google.com">Chrome Web Store Listing</a>
+  &middot; <a href="mailto:support@tabmod.app">Support</a>
+</div>
+
+</body>
+</html>
